@@ -5,6 +5,9 @@ Course website boilerplate, modeled on the Efficient AI site.
 ## Layout
 
 - `index.html` — course homepage
+- `course-information.html` — course structure and grading
+- `project.md` — project details, written in Markdown
+- `project.html` — Project page that displays `project.md`
 - `styles.css` — homepage styles
 - `course_lectures/` — lecture slides, notes, and shared assets
 - `course_lectures/assets/slide-background.png` — shared reveal.js background
