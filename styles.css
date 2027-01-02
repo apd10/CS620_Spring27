@@ -235,7 +235,8 @@ body {
   border-top: 1px solid var(--line);
 }
 
-.schedule-header p.tentative {
+.schedule-header p.tentative,
+.content h4 .tentative {
   display: inline-block;
   margin: 0.55rem 0 0;
   padding: 0.15rem 0.55rem;
@@ -246,6 +247,11 @@ body {
   font-weight: 600;
   letter-spacing: 0.06em;
   text-transform: uppercase;
+}
+
+.content h4 .tentative {
+  margin: 0 0 0 0.45rem;
+  vertical-align: middle;
 }
 
 .schedule-header p.logistics-note {
@@ -341,6 +347,16 @@ dd {
 .schedule-header p {
   margin: 0.4rem 0 0;
   color: var(--muted);
+}
+
+.schedule-header a {
+  color: var(--accent);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.schedule-header a:hover {
+  text-decoration: underline;
 }
 
 .project-links {
@@ -470,10 +486,10 @@ tbody td:nth-child(3) {
   min-width: 12rem;
 }
 
-tbody td:nth-child(4),
-tbody td:nth-child(5) {
-  color: var(--muted);
-  white-space: nowrap;
+tbody td:nth-child(4) {
+  color: var(--ink);
+  font-weight: 500;
+  min-width: 11rem;
 }
 
 tbody td a {
